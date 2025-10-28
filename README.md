@@ -169,4 +169,4 @@ seaborn
 nltk
 ipywidgets
 wordcloud   # optional
-jupyter
+jupyter.
